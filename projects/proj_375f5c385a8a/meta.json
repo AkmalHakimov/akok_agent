@@ -1,0 +1,112 @@
+{
+  "project_id": "375f5c385a8a",
+  "prompt": "Build a premium landing page using Tailwind + Framer Motion.\n\nRequirements:\n\nFade-in hero\n\nAnimated pricing cards\n\nScroll-triggered feature animations\n\nModern glassmorphism style\n\nThis tests:\n\nAdvanced animation generation\n\nLibrary usage\n\nArchitectural depth",
+  "intent": {
+    "summary": "Build a premium landing page using Tailwind + Framer Motion. Requirements: Fade-in hero Animated pricing cards Scroll-triggered feature animations Modern glassmorphism style This tests: Advanced animation generation Library usage Architectural depth",
+    "project_type": "fullstack-web",
+    "tech_stack": [
+      "Tailwind CSS"
+    ],
+    "features": [
+      "Build a premium landing page using Tailwind + Framer Motion",
+      "Requirements:",
+      "Fade-in hero",
+      "Animated pricing cards",
+      "Scroll-triggered feature animations",
+      "Modern glassmorphism style"
+    ],
+    "constraints": [
+      "Use clean architecture",
+      "Prefer async I/O where applicable",
+      "Ship with runnable defaults"
+    ]
+  },
+  "plan": [
+    {
+      "path": "README.md",
+      "description": "Project overview, setup, and architecture",
+      "language": "markdown"
+    },
+    {
+      "path": "backend/main.py",
+      "description": "FastAPI app entrypoint and routes",
+      "language": "python"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "description": "Python dependencies",
+      "language": "text"
+    },
+    {
+      "path": "frontend/package.json",
+      "description": "Frontend package manifest",
+      "language": "json"
+    },
+    {
+      "path": "frontend/app/page.tsx",
+      "description": "Main UI page",
+      "language": "typescript"
+    },
+    {
+      "path": "frontend/app/layout.tsx",
+      "description": "Next.js App Router root layout",
+      "language": "typescript"
+    },
+    {
+      "path": "frontend/app/globals.css",
+      "description": "Tailwind CSS directives and global styles",
+      "language": "css"
+    },
+    {
+      "path": "frontend/components/Hero.tsx",
+      "description": "Landing page hero section",
+      "language": "typescript"
+    },
+    {
+      "path": "frontend/components/Pricing.tsx",
+      "description": "Pricing tiers section",
+      "language": "typescript"
+    },
+    {
+      "path": "frontend/components/ContactForm.tsx",
+      "description": "Contact form section",
+      "language": "typescript"
+    },
+    {
+      "path": "frontend/tailwind.config.ts",
+      "description": "Tailwind content configuration",
+      "language": "typescript"
+    },
+    {
+      "path": "frontend/postcss.config.js",
+      "description": "PostCSS setup for Tailwind CSS",
+      "language": "javascript"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "description": "TypeScript configuration",
+      "language": "json"
+    },
+    {
+      "path": "frontend/next-env.d.ts",
+      "description": "Next.js TypeScript environment declarations",
+      "language": "typescript"
+    }
+  ],
+  "status": "completed",
+  "timestamps": {
+    "created_at": "2026-02-15T06:25:17.746118Z",
+    "updated_at": "2026-02-15T07:06:40.246929Z",
+    "completed_at": "2026-02-15T06:25:17.797958Z"
+  },
+  "errors": [],
+  "preview": {
+    "status": "stopped",
+    "port": null,
+    "url": null,
+    "container_name": "ai-coder-preview-proj_375f5c385a8a",
+    "last_started_at": "2026-02-15T06:25:20.272877Z",
+    "last_activity_at": "2026-02-15T07:06:40.243685Z",
+    "error": "Idle timeout reached"
+  }
+}

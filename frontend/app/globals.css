@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 0% -10%, rgba(34, 211, 238, 0.18), transparent 50%),
+    radial-gradient(900px 400px at 100% -10%, rgba(56, 189, 248, 0.14), transparent 45%),
+    linear-gradient(180deg, #0b1220 0%, #0a0f1b 100%);
+  color: #e6edf9;
+}
+
+code,
+pre {
+  font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace;
+}

@@ -1,0 +1,66 @@
+{
+  "project_id": "8ac9b30e1eb6",
+  "prompt": "Build personal website for a developer",
+  "intent": {
+    "summary": "Build personal website for a developer",
+    "project_type": "fullstack-web",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS"
+    ],
+    "features": [
+      "Build personal website for a developer"
+    ],
+    "constraints": [
+      "Use clean architecture",
+      "Prefer async I/O where applicable",
+      "Ship with runnable defaults"
+    ]
+  },
+  "plan": [
+    {
+      "path": "README.md",
+      "description": "Project overview, setup, and architecture",
+      "language": "markdown"
+    },
+    {
+      "path": "backend/main.py",
+      "description": "FastAPI app entrypoint and routes",
+      "language": "python"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "description": "Python dependencies",
+      "language": "text"
+    },
+    {
+      "path": "frontend/package.json",
+      "description": "Frontend package manifest",
+      "language": "json"
+    },
+    {
+      "path": "frontend/app/page.tsx",
+      "description": "Main UI page",
+      "language": "typescript"
+    }
+  ],
+  "status": "completed",
+  "timestamps": {
+    "created_at": "2026-02-15T06:27:37.808533Z",
+    "updated_at": "2026-02-15T07:06:45.203251Z",
+    "completed_at": "2026-02-15T06:27:37.838450Z"
+  },
+  "errors": [],
+  "preview": {
+    "status": "stopped",
+    "port": null,
+    "url": null,
+    "container_name": "ai-coder-preview-proj_8ac9b30e1eb6",
+    "last_started_at": "2026-02-15T06:27:37.844342Z",
+    "last_activity_at": "2026-02-15T07:06:45.193642Z",
+    "error": "Idle timeout reached"
+  }
+}

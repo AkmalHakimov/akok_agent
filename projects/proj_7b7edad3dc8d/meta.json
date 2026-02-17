@@ -1,0 +1,66 @@
+{
+  "project_id": "7b7edad3dc8d",
+  "prompt": "Build a landing page for a SaaS startup with pricing and contact form",
+  "intent": {
+    "summary": "Build a landing page for a SaaS startup with pricing and contact form",
+    "project_type": "fullstack-web",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS"
+    ],
+    "features": [
+      "Build a landing page for a SaaS startup with pricing and contact form"
+    ],
+    "constraints": [
+      "Use clean architecture",
+      "Prefer async I/O where applicable",
+      "Ship with runnable defaults"
+    ]
+  },
+  "plan": [
+    {
+      "path": "README.md",
+      "description": "Project overview, setup, and architecture",
+      "language": "markdown"
+    },
+    {
+      "path": "backend/main.py",
+      "description": "FastAPI app entrypoint and routes",
+      "language": "python"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "description": "Python dependencies",
+      "language": "text"
+    },
+    {
+      "path": "frontend/package.json",
+      "description": "Frontend package manifest",
+      "language": "json"
+    },
+    {
+      "path": "frontend/app/page.tsx",
+      "description": "Main UI page",
+      "language": "typescript"
+    }
+  ],
+  "status": "completed",
+  "timestamps": {
+    "created_at": "2026-02-15T06:12:51.512874Z",
+    "updated_at": "2026-02-15T07:06:41.982426Z",
+    "completed_at": "2026-02-15T06:12:51.579332Z"
+  },
+  "errors": [],
+  "preview": {
+    "status": "stopped",
+    "port": null,
+    "url": null,
+    "container_name": "ai-coder-preview-proj_7b7edad3dc8d",
+    "last_started_at": "2026-02-15T06:12:53.905551Z",
+    "last_activity_at": "2026-02-15T07:06:41.979279Z",
+    "error": "Idle timeout reached"
+  }
+}

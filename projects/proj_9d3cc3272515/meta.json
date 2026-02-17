@@ -1,0 +1,71 @@
+{
+  "project_id": "9d3cc3272515",
+  "prompt": "4\ufe0f\u20e3 GitHub Clone (Frontend Only)\n\nBuild a simplified GitHub profile page.\n\nRequirements:\n\nProfile header\n\nRepositories list\n\nTabs (Overview, Repos, Projects)\n\nContribution heatmap mock\n\nDark theme\n\nResponsive grid\n\nThis tests:\n\nComplex layout rendering\n\nTabs logic",
+  "intent": {
+    "summary": "4\ufe0f\u20e3 GitHub Clone (Frontend Only) Build a simplified GitHub profile page. Requirements: Profile header Repositories list Tabs (Overview, Repos, Projects) Contribution heatmap mock Dark theme Responsive grid This tests: Complex layout rendering Tabs logic",
+    "project_type": "fullstack-web",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS"
+    ],
+    "features": [
+      "4\ufe0f\u20e3 GitHub Clone (Frontend Only)",
+      "Build a simplified GitHub profile page",
+      "Requirements:",
+      "Profile header",
+      "Repositories list",
+      "Tabs (Overview, Repos, Projects)"
+    ],
+    "constraints": [
+      "Use clean architecture",
+      "Prefer async I/O where applicable",
+      "Ship with runnable defaults"
+    ]
+  },
+  "plan": [
+    {
+      "path": "README.md",
+      "description": "Project overview, setup, and architecture",
+      "language": "markdown"
+    },
+    {
+      "path": "backend/main.py",
+      "description": "FastAPI app entrypoint and routes",
+      "language": "python"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "description": "Python dependencies",
+      "language": "text"
+    },
+    {
+      "path": "frontend/package.json",
+      "description": "Frontend package manifest",
+      "language": "json"
+    },
+    {
+      "path": "frontend/app/page.tsx",
+      "description": "Main UI page",
+      "language": "typescript"
+    }
+  ],
+  "status": "completed",
+  "timestamps": {
+    "created_at": "2026-02-15T06:23:40.973985Z",
+    "updated_at": "2026-02-15T07:06:46.543396Z",
+    "completed_at": "2026-02-15T06:23:41.002000Z"
+  },
+  "errors": [],
+  "preview": {
+    "status": "stopped",
+    "port": null,
+    "url": null,
+    "container_name": "ai-coder-preview-proj_9d3cc3272515",
+    "last_started_at": "2026-02-15T06:23:41.005603Z",
+    "last_activity_at": "2026-02-15T07:06:46.539932Z",
+    "error": "Idle timeout reached"
+  }
+}

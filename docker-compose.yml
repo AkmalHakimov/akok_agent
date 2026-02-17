@@ -1,0 +1,63 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: ai-coder-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - AICODER_LOG_LEVEL=INFO
+      - AICODER_CORS_ORIGINS=["http://localhost:3000"]
+      - AICODER_LLM_PROVIDER=mock
+      - AICODER_PREVIEW_RUNNER_IMAGE=ai-coder-preview-runner:latest
+      - AICODER_PREVIEW_PROJECTS_HOST_ROOT=${PWD}/projects
+      - AICODER_PREVIEW_PUBLIC_BASE_URL=http://localhost
+    volumes:
+      - ./projects:/app/projects
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - preview-runner
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: ai-coder-frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
+      - NEXT_PUBLIC_N8N_WEBHOOK_URL=http://localhost:5678/webhook-test/ai-coder
+
+  n8n:
+    image: n8nio/n8n:1.95.3
+    container_name: ai-coder-n8n
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_HOST=0.0.0.0
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+      - WEBHOOK_URL=http://localhost:5678/
+      - N8N_LOG_LEVEL=debug
+      - NODE_FUNCTION_ALLOW_EXTERNAL=*
+      - N8N_DIAGNOSTICS_ENABLED=false
+    volumes:
+      - ./n8n/data:/home/node/.n8n
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      - backend
+
+  preview-runner:
+    build:
+      context: .
+      dockerfile: preview-runner/Dockerfile
+    image: ai-coder-preview-runner:latest
+    container_name: ai-coder-preview-runner
+    entrypoint: ["tail", "-f", "/dev/null"]
